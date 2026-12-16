@@ -128,4 +128,60 @@ export const projects = [
       },
     },
   },
+  {
+    slug: 'barateou',
+    type: 'uiux',
+    tags: ['Figma', 'UI/UX'],
+    cover: '/projects/barateou/barateou-capa.png',
+    heroImage: '/projects/barateou/barateou-apresentacao.png',
+    
+   content: {
+  pt: {
+    title: 'Barateou',
+    summary:
+      'O Barateou é um conceito de app para feiras livres que mostra os preços caindo durante a xepa. A proposta ajuda clientes a encontrar ofertas e feirantes a vender produtos que poderiam sobrar. O projeto explora uma direção visual maximalista inspirada na feira.',
+    detailIntro:
+      'Conceito de aplicativo para acompanhar os descontos da xepa em feiras livres.',
+    heroImageAlt: 'Apresentação das telas do conceito Barateou.',
+    problemTitle: 'O desafio e proposta',
+    problem:
+      'Na hora da xepa, os feirantes baixam os preços para vender produtos que poderiam sobrar. O Barateou propõe deixar essas ofertas mais visíveis para que os clientes encontrem oportunidades de economia. Reunir as ofertas em três telas: a feira, com o tempo até a xepa; a barraca, com os preços atualizados; e a sacola, com o total e a economia.',
+    sections: [
+      {
+        title: 'Direção visual',
+        text: 'A interface parte de elementos visuais da feira, como lonas listradas, cartazes de preço e letreiros. O maximalismo aparece nas cores e na tipografia, enquanto bordas e sombras neo-brutalistas ajudam a organizar as informações.',
+      },
+      {
+        title: 'Sistema visual',
+        text: 'Yellowtail nos nomes, Alfa Slab One em preços e produtos, Archivo nos detalhes. Botões principais em quase preto, cantos retos e sombras sem desfoque.',
+        image: '/projects/barateou/barateou-sistema-visual.png',
+        imageAlt: 'Representação do sistema visual do Barateou.',
+      },
+    ],
+  },
+  en: {
+    title: 'Barateou',
+    summary:
+      'Barateou is an app concept for Brazilian street markets that shows prices dropping during the xepa, the final hours of the market. It helps shoppers find deals and vendors sell produce that might otherwise be left over. The project explores a maximalist visual direction inspired by the market.',
+    detailIntro:
+      'An app concept for following end of day discounts at Brazilian street markets.',
+    heroImageAlt: 'A presentation of the Barateou app concept screens.',
+    problemTitle: 'The challenge and concept',
+    problem:
+      'During the xepa, vendors lower their prices to sell produce that might otherwise be left over. Barateou aims to make these offers more visible so that shoppers can find opportunities to save. It brings them together in three screens: the market, with the time left until the xepa; the stall, with updated prices; and the shopping bag, with the total and savings.',
+    sections: [
+      {
+        title: 'Visual direction',
+        text: 'The interface draws on visual elements from the market, such as striped awnings, price signs and lettering. Maximalism shapes the colors and typography, while neobrutalist borders and shadows help organize the information.',
+      },
+      {
+        title: 'Visual system',
+        text:  'Yellowtail for names, Alfa Slab One for prices and products, Archivo for details. Near black primary buttons, square corners and hard shadows.',
+        image: '/projects/barateou/barateou-sistema-visual.png',
+        imageAlt: 'Overview of the Barateou visual system.',
+      },
+    ],
+  },
+},
+  },
 ]

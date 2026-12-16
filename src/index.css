@@ -179,24 +179,6 @@ html {
   }
 }
 
-@keyframes trace-contact-icon {
-  to {
-    stroke-dashoffset: 0;
-  }
-}
-
-.contact-icon-trace {
-  stroke-dasharray: 164;
-  stroke-dashoffset: 164;
-  opacity: 0;
-}
-
-.contact-icon-link:hover .contact-icon-trace,
-.contact-icon-link:focus-visible .contact-icon-trace {
-  opacity: 1;
-  animation: trace-contact-icon 0.7s ease-out forwards;
-}
-
 @media (prefers-reduced-motion: reduce) {
   .hero-title-enter,
   .hero-intro-line {
@@ -215,18 +197,9 @@ html {
     opacity: 0;
   }
 
-  .contact-icon-link:hover .contact-icon-trace,
-  .contact-icon-link:focus-visible .contact-icon-trace {
-    animation: none;
-    stroke-dashoffset: 0;
-  }
 }
 
 @media (max-width: 639px) and (prefers-reduced-motion: reduce) {
-  .hero-smoke {
-    filter: url(#hero-smoke-mobile-blur);
-  }
-
   .puff {
     animation: none;
     opacity: 0.4;

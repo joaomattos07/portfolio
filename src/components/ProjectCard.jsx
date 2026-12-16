@@ -32,7 +32,7 @@ const linkIcons = {
 
 export default function ProjectCard({ project }) {
   const { t } = useLanguage()
-  const cover = project.cover ?? project.images?.[0]
+  const cover = project.cover
   const detailUrl = `/projetos/${project.slug}`
   const links = Object.entries(project.links ?? {})
   const tags = project.tags ?? [t.types[project.type]]

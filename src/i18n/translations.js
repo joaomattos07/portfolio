@@ -84,7 +84,6 @@ export const translations = {
         prototype: 'Ver protótipo',
         behance: 'Ver no Behance',
       },
-      imageAlt: 'imagem',
       problem: 'O problema',
     },
 
@@ -179,7 +178,6 @@ export const translations = {
         prototype: 'View prototype',
         behance: 'View on Behance',
       },
-      imageAlt: 'image',
       problem: 'The problem',
     },
 

@@ -64,7 +64,6 @@ const puffs = [
 ]
 
 const phoneMatrix = 'matrix(0.866 -0.5 0.866 0.5 542 490)'
-const phoneSideColor = (d) => (d === 1 ? '#000000' : d <= 5 ? '#000000' : '#000000')
 
 const keyStyle = { fill: '#0f0f11', stroke: '#2a2826', strokeWidth: 0.7 }
 
@@ -239,7 +238,7 @@ export default function HeroIllustration({ className = '' }) {
 
       {Array.from({ length: 10 }, (_, i) => 10 - i).map((d) => (
         <g key={d} transform={`translate(0 ${d})`}>
-          <rect width="150" height="66" rx="12" fill={phoneSideColor(d)} transform={phoneMatrix} />
+          <rect width="150" height="66" rx="12" fill="#000000" transform={phoneMatrix} />
         </g>
       ))}
 

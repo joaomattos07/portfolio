@@ -41,22 +41,6 @@ export function DownloadIcon({ className = 'h-5 w-5' }) {
   )
 }
 
-export function ArrowUpRightIcon({ className = 'h-5 w-5' }) {
-  return (
-    <svg {...stroke} className={className}>
-      <path d="M7 17 17 7M8 7h9v9" />
-    </svg>
-  )
-}
-
-export function ExpandIcon({ className = 'h-5 w-5' }) {
-  return (
-    <svg {...stroke} className={className}>
-      <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
-    </svg>
-  )
-}
-
 export const contactIcons = {
   email: MailIcon,
   linkedin: LinkedInIcon,

@@ -179,6 +179,17 @@ export default function ProjectDetail() {
         </div>
       )}
 
+      {project.heroImage && (
+        <figure className="-mx-4 mt-[32px] md:-mx-6">
+          <img
+            src={project.heroImage}
+            alt={project.heroImageAlt ?? project.title}
+            className="mx-auto block h-auto w-full"
+            loading="eager"
+          />
+        </figure>
+      )}
+
       {project.slug === 'portfolio' && (
         <figure className="-mx-4 mt-[32px] md:-mx-6">
           <img
