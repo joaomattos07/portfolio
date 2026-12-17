@@ -167,7 +167,7 @@ html {
       );
     background-position: left center, right center;
     background-repeat: no-repeat;
-    background-size: calc(12.5% + 2px) 100%, calc(12.5% + 2px) 100%;
+    background-size: calc(15% + 2px) 100%, calc(15% + 2px) 100%;
   }
 
   .hero-smoke {
